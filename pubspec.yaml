@@ -3,7 +3,7 @@ description: تطبيق مجتمعي لمعرفة حالة محطات الوقو
 publish_to: 'none'
 
 # الرقم بعد + هو versionCode. يجب أن يكون أكبر من رقم آخر نسخة رُفعت إلى Google Play.
-version: 1.3.0+3
+version: 1.3.0+4
 
 environment:
   sdk: '>=3.9.0 <4.0.0'
